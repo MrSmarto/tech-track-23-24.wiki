@@ -1,4 +1,4 @@
-## Table of Contents (Sidemenu)
+## Table of Contents
 
 - **[Introduction](#introduction)**
   - Overview of my project
