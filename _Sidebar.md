@@ -1,7 +1,7 @@
 ## Table of Contents
 
-[Wiki](https://github.com/MrSmarto/tech-track-23-24/wiki)
-
+**[Wiki](https://github.com/MrSmarto/tech-track-23-24/wiki)
+  - Start & explanation of this wiki 
 **[Introduction](https://github.com/MrSmarto/tech-track-23-24/wiki/Introduction)**
   - Overview of my project
   - Objectives and scope
