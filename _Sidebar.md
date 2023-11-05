@@ -5,11 +5,9 @@
 
 **[Introduction - WEEK 1](https://github.com/MrSmarto/tech-track-23-24/wiki/Introduction)**
 
-- [Opdrachten](https://github.com/MrSmarto/tech-track-23-24/wiki/Opdrachten)
   
 **[Week 1: Initiation](https://github.com/MrSmarto/tech-track-23-24/wiki/Initiation)**
-  - Brainstorming and ideation
-  - Setting up my repository
+  - [Opdrachten](https://github.com/MrSmarto/tech-track-23-24/wiki/Opdrachten)
   
 **[Week 2: Architecture](https://github.com/MrSmarto/tech-track-23-24/wiki/Architecture)**
   - Choosing the right tools and libraries
