@@ -228,27 +228,42 @@ const data = [
 Hier is de functie die ik ga gebruiken om de dataset te normaliseren en vervolgens in de tabel te genereren:
 
 ```javascript
+// Functie om de data te normaliseren en een tabel te genereren
 function generateTable(data) {
-  // Selecteer de tabel en de onderdelen
+  // Selecteer de tabel en haar onderdelen
   const table = document.querySelector('table');
   const thead = table.querySelector('thead');
   const tbody = table.querySelector('tbody');
 
   // Normaliseer de dataset
   const normalizedData = data.map(item => ({
-    id: parseInt(item.id, 10),
-    name: item.name.charAt(0).toUpperCase() + item.name.slice(1).toLowerCase(),
-    kaas: item.kaas.toString().toLowerCase() === 'true',
-    coords: `Lat: ${item.coords.lat}, Long: ${item.coords.long}`
+    id: parseInt(item.id, 10), // Zet de ID om naar een nummer
+    name: item.name.charAt(0).toUpperCase() + item.name.slice(1).toLowerCase(), // Normaliseer de naam
+    kaas: String(item.kaas).toLowerCase() === 'true', // Zet kaas om naar een boolean
+    coords: `Lat: ${item.coords.lat}, Long: ${item.coords.long}` // Formatteer de coördinaten
   }));
 
-  // Voeg de tabelkoppen toe (hergebruik van Exercise 1)
+  // Genereer de tabelkoppen
+  Object.keys(normalizedData[0]).forEach(key => {
+    const th = document.createElement('th');
+    th.textContent = key;
+    thead.querySelector('tr').appendChild(th);
+  });
 
-  // Genereer de tabelrijen met de genormaliseerde data
-  // ... Code om de tabelrijen toe te voegen zoals in Exercise 1 ...
-
+  // Genereer de tabelrijen
+  normalizedData.forEach(item => {
+    const tr = document.createElement('tr');
+    Object.values(item).forEach(value => {
+      const td = document.createElement('td');
+      // Controleer of de waarde een boolean is en converteer deze naar een leesbare string
+      td.textContent = typeof value === 'boolean' ? (value ? 'Ja' : 'Nee') : value;
+      tr.appendChild(td);
+    });
+    tbody.appendChild(tr);
+  });
 }
 
-// Roep de functie aan met onze dataset
+// Roep de functie aan om de tabel te genereren
 generateTable(data);
+
 ```
