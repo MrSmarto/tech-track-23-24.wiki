@@ -2,9 +2,9 @@
 
 ## Exercise 1: Normalizing an Array of Mixed Data Types
 
-In deze oefening hebben we een array `data` met gemengde datatypes. Onze taak is om alle elementen te normaliseren naar getallen. Dit is een veelvoorkomende operatie wanneer we data uit verschillende bronnen halen en een consistente datatype nodig hebben om berekeningen of vergelijkingen uit te voeren.
+In deze oefening heb ik een array `data` met gemengde datatypes. mijn taak is om alle elementen te normaliseren naar getallen. Dit is een veelvoorkomend probleem wanneer ik bijvoorbeeld data uit verschillende bronnen moet halen en een consistente datatype nodig heb.
 
-De oplossing maakt gebruik van de `map()` methode, die een nieuwe array retourneert met de resultaten van het uitvoeren van een functie voor elk array-element.
+Ik maak gebruik van de `map()` methode, die een nieuwe array retour stuurt met de resultaten van het uitvoeren van een functie voor elk array-element.
 
 Hier is de JavaScript-functie die deze taak uitvoert:
 
@@ -26,9 +26,9 @@ console.log(normalizeData(data));
 
 ## Exercise 2: Capitalizing Strings in an Array
 
-In deze oefening krijgen we een array `data` met strings die inconsistent gebruik maken van hoofdletters. Het doel is om elke string te converteren naar lowercase met een hoofdletter als eerste karakter.
+In deze oefening krijg ik een array `data` met strings die inconsistent gebruik maken van hoofdletters. Het doel is om elke string te converteren naar lowercase met een hoofdletter als eerste karakter.
 
-De functie `capitalizeStrings` maakt gebruik van de `map()` methode om over elk element van de array te itereren, en past string manipulatie toe om de gewenste format te bereiken.
+De functie `capitalizeStrings` maakt gebruik van de `map()` methode om over elk element van de array te kijken, en past dan ook string manipulatie toe om dit probleem te kunnen oplossen.
 
 Hier is de JavaScript-functie voor deze bewerking:
 
@@ -55,9 +55,9 @@ console.log(capitalizeStrings(data));
 
 ## Exercise 3: Transforming and Normalizing an Array of Objects
 
-In de derde oefening hebben we een array van objecten die enkele inconsistenties bevat in de datastructuur. We moeten deze normaliseren, overbodige velden verwijderen en de data filteren.
+In de derde oefening heb ik een array van objecten die een paar inconsistenties heeft in de datastructuur. Ik moet deze normaliseren, overbodige velden verwijderen en de data filteren.
 
-De uitdaging hierbij is om meerdere transformaties uit te voeren: normaliseren van namen, converteren van leeftijden naar getallen, en filteren op leeftijd. Hieronder vind je de oplossing die deze problemen aanpakt.
+De uitdaging hierbij is om meerdere transformaties uit te voeren: normaliseren van namen, converteren van leeftijden naar getallen, en filteren op leeftijd. Hieronder vind je mijn oplossing die deze problemen aanpakt.
 
 ```javascript
 const data = [
@@ -81,14 +81,14 @@ console.log(transformData(data));
 
 ## Thursday Exercise 1: Dynamic Table Creation
 
-Deze oefening laat zien hoe je een HTML-tabel dynamisch genereert met JavaScript, gebruikmakend van een genormaliseerde dataset. Het doel is om de basisconcepten van DOM-manipulatie in JavaScript te oefenen en een flexibele manier te leren om data in tabulaire vorm te presenteren.
+Deze oefening laat zien hoe je een HTML tabel dynamisch genereert met JavaScript, met een `genormaliseerde dataset`. Het doel is om de basisconcepten van DOM manipulatie in JavaScript te oefenen en een goede, flexibele manier te leren om data in een goede vorm te presenteren.
 
 ### HTML Structuur
 
-We beginnen met de volgende eenvoudige HTML-opmaak voor onze tabel:
+Ik begin met de volgende eenvoudige HTML opmaak voor de tabel:
 
 ```html
-<!-- Basis HTML-structuur voor onze tabel -->
+<!-- Basis HTML-structuur voor de tabel -->
 <table>
   <thead>
     <tr>
@@ -101,12 +101,36 @@ We beginnen met de volgende eenvoudige HTML-opmaak voor onze tabel:
 </table>
 ```
 
-### JavaScript
+### Data set
 
-Vervolgens maken we een JavaScript-functie generateTable die deze tabel zal vullen op basis van onze data array:
+Ik werk met een volgende `genormaliseerde dataset`:
 
 ```javascript
-// Onze genormaliseerde dataset
+const data = [
+	{
+		id: 1,
+		name: 'Robert',
+		kaas: true,
+	},
+	{
+		id: 2,
+		name: 'Vincent',
+		kaas: false,
+	},
+	{
+		id: 3,
+		name: 'Laura',
+		kaas: true,
+	},
+]
+```
+
+### JavaScript
+
+Vervolgens maken we een JavaScript-functie `generateTable` die deze tabel zal vullen op basis van onze data array:
+
+```javascript
+// De genormaliseerde dataset
 const data = [
   { id: 1, name: 'Robert', kaas: true },
   { id: 2, name: 'Vincent', kaas: false },
@@ -145,14 +169,14 @@ generateTable();
 
 ## Thursday Exercise 2: Data Normalization and Table Generation
 
-In deze oefening gaan we een stap verder dan de vorige door een niet-genormaliseerde dataset te nemen en deze geschikt te maken voor weergave in een HTML-tabel. We zullen JavaScript gebruiken om de data te normaliseren en vervolgens een tabel te genereren die de gezuiverde gegevens toont.
+In deze oefening ga ik een stap verder dan de vorige door een `niet-genormaliseerde dataset` te gebruiken en deze bruikbaar te maken voor de  HTML-tabel. Ik ga JavaScript gebruiken om de data te normaliseren en vervolgens een tabel te genereren die schone gegevens laat zien.
 
 ### HTML Structuur
 
-We beginnen met de volgende HTML-opmaak voor onze tabel:
+Ik begin met de volgende eenvoudige HTML opmaak voor de tabel:
 
 ```html
-<!-- Basis HTML-structuur voor onze tabel -->
+<!-- Basis HTML-structuur voor de tabel -->
 <table>
   <thead>
     <tr>
@@ -167,7 +191,7 @@ We beginnen met de volgende HTML-opmaak voor onze tabel:
 
 ### Data set
 
-We werken met de volgende niet-genormaliseerde dataset:
+Ik werk met de volgende `niet-genormaliseerde dataset`:
 
 ```javascript
 const data = [
@@ -201,11 +225,11 @@ const data = [
 
 ### Javascript
 
-Hier is de functie die we zullen gebruiken om de dataset te normaliseren en vervolgens de tabel te genereren:
+Hier is de functie die ik ga gebruiken om de dataset te normaliseren en vervolgens in de tabel te genereren:
 
 ```javascript
 function generateTable(data) {
-  // Selecteer de tabel en haar onderdelen
+  // Selecteer de tabel en de onderdelen
   const table = document.querySelector('table');
   const thead = table.querySelector('thead');
   const tbody = table.querySelector('tbody');
