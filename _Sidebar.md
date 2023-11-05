@@ -2,9 +2,6 @@
 
 **[Wiki](https://github.com/MrSmarto/tech-track-23-24/wiki)**
   - Start & explanation of this wiki 
-
-**[Introduction - WEEK 1](https://github.com/MrSmarto/tech-track-23-24/wiki/Introduction)**
-
   
 **[Week 1: Initiation](https://github.com/MrSmarto/tech-track-23-24/wiki/Initiation)**
   - [Opdrachten](https://github.com/MrSmarto/tech-track-23-24/wiki/Opdrachten)
