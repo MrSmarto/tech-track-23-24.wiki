@@ -5,11 +5,7 @@
 
 **[Introduction - WEEK 1](https://github.com/MrSmarto/tech-track-23-24/wiki/Introduction)**
 
-- Import/ Export
-- Scope and return values
-- Functional patterns
-- .map().filter().reduce() & number
-- Opdrachten
+- [Opdrachten](https://github.com/MrSmarto/tech-track-23-24/wiki/Opdrachten)
   
 **[Week 1: Initiation](https://github.com/MrSmarto/tech-track-23-24/wiki/Initiation)**
   - Brainstorming and ideation
