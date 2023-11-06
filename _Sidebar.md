@@ -4,7 +4,11 @@
   - [Start & explanation of this wiki](https://github.com/MrSmarto/tech-track-23-24/wiki)
   
 **Week 1: Initiation**
-  - [Opdrachten](https://github.com/MrSmarto/tech-track-23-24/wiki/Opdrachten)
+  - [Dinsdag | Opdracht 1](https://github.com/MrSmarto/tech-track-23-24/wiki/Dinsdag-%7C-Opdracht-1)
+  - [Dinsdag | Opdracht 2](https://github.com/MrSmarto/tech-track-23-24/wiki/Dinsdag-%7C-Opdracht-2)
+  - [Dinsdag | Opdracht 3](https://github.com/MrSmarto/tech-track-23-24/wiki/Dinsdag-%7C-Opdracht-3)
+  - [Donderdag | Opdracht 1](https://github.com/MrSmarto/tech-track-23-24/wiki/Donderdag-%7C-Opdracht-1)
+  - [Donderdag | Opdracht 2](https://github.com/MrSmarto/tech-track-23-24/wiki/Donderdag-%7C-Opdracht-2)
   - [Samenvatting](https://github.com/MrSmarto/tech-track-23-24/wiki/Samenvatting-%E2%80%90-Initiation)
   
 **[Week 2: Architecture](https://github.com/MrSmarto/tech-track-23-24/wiki/Architecture)**
