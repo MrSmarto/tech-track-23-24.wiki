@@ -12,8 +12,10 @@
   - [Samenvatting](https://github.com/MrSmarto/tech-track-23-24/wiki/Samenvatting-%E2%80%90-Initiation)
   
 **[Week 2: Architecture](https://github.com/MrSmarto/tech-track-23-24/wiki/Architecture)**
-  - Choosing the right tools and libraries
-  - Initial setup and configurations
+  - [Dinsdag | Opdracht 1](https://github.com/MrSmarto/tech-track-23-24/wiki/Dinsdag-%7C-Opdracht-1-%7C-Week-2)
+  - [Donderdag | Opdracht 1](https://github.com/MrSmarto/tech-track-23-24/wiki/Donderdag-%7C-Opdracht-1-%7C-Week-2)
+  - [Samenvatting](https://github.com/MrSmarto/tech-track-23-24/wiki/Samenvatting-%E2%80%90-Architecture)
+
   
 **[Week 3: Visualizations](https://github.com/MrSmarto/tech-track-23-24/wiki/Visualizations)**
   - Designing the main visual components
