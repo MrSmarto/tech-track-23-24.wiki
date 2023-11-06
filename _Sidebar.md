@@ -18,8 +18,8 @@
 
   
 **[Week 3: Visualizations](https://github.com/MrSmarto/tech-track-23-24/wiki/Visualizations)**
-  - Designing the main visual components
-  - Data integration
+  - [Maandag | Opdracht](https://github.com/MrSmarto/tech-track-23-24/wiki/Dinsdag-%7C-Opdracht-1-%7C-Week-2)
+  - [Samenvatting](https://github.com/MrSmarto/tech-track-23-24/wiki/Samenvatting-%E2%80%90-Visualizations)
   
 **[Week 4: Storytelling](https://github.com/MrSmarto/tech-track-23-24/wiki/Storytelling)**
   - Integrating narrative elements
