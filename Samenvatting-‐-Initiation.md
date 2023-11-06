@@ -1,4 +1,4 @@
-# Week 1 Reflectie: De Introductie tot Interactieve Data Visualisatie
+# Week 1 Reflectie
 
 In de eerste week van de Tech-Track ben ik begonnen aan een reis door de wereld van interactieve data visualisatie. Deze week was een introductie in de fundamenten van het werken met datasets en het visualiseren van informatie door middel van een paar opdrachten en lessen op de campus.
 
