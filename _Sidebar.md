@@ -1,10 +1,11 @@
 ## Table of Contents
 
-**[Wiki](https://github.com/MrSmarto/tech-track-23-24/wiki)**
-  - Start & explanation of this wiki 
+**Wiki**
+  - [Start & explanation of this wiki](https://github.com/MrSmarto/tech-track-23-24/wiki)
   
-**[Week 1: Initiation](https://github.com/MrSmarto/tech-track-23-24/wiki/Initiation)**
+**Week 1: Initiation**
   - [Opdrachten](https://github.com/MrSmarto/tech-track-23-24/wiki/Opdrachten)
+  - [Samenvatting](https://github.com/MrSmarto/tech-track-23-24/wiki/Samenvatting-%E2%80%90-Initiation)
   
 **[Week 2: Architecture](https://github.com/MrSmarto/tech-track-23-24/wiki/Architecture)**
   - Choosing the right tools and libraries
