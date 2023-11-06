@@ -1,6 +1,6 @@
 # Week 1 Reflectie
 
-In de eerste week van de Tech-Track ben ik begonnen aan een reis door de wereld van interactieve data visualisatie. Deze week was een introductie in de fundamenten van het werken met datasets en het visualiseren van informatie door middel van een paar opdrachten en lessen op de campus.
+In de eerste week van de Tech-Track ben ik begonnen aan de wereld van interactieve WEB data visualisaties. Deze week was een introductie tot de basics van het werken met datasets en het visualiseren van informatie door middel van een paar opdrachten.
 
 ## Maandag 
 Op maandag werd ik verwelkomd in de cursus. Na een overzicht van de cursusstructuur, leraren en beoordelingscriteria, moest ik een survey invullen die op het eerste gezicht niet erg gestructureerd leek. De reden achter deze aanpak werd later duidelijk; het was een voorbereiding op het werken met rommelige datasets. Vervolgens heb ik mijn GitHub-repository opgezet, mijn VS Code-omgeving klaargemaakt en ben ik begonnen met het verkennen van de API met de surveygegevens.
