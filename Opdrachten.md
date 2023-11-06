@@ -265,5 +265,4 @@ function generateTable(data) {
 
 // Roep de functie aan om de tabel te genereren
 generateTable(data);
-
 ```
