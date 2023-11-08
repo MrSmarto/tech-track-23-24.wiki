@@ -13,7 +13,7 @@
   
 **Week 2: Architecture**
   - [Dinsdag | Opdracht: Research Datasets](https://github.com/MrSmarto/tech-track-23-24/wiki/Dinsdag-%7C-Opdracht-1-%7C-Week-2)
-  - [Donderdag | Opdracht: Extra Research](https://github.com/MrSmarto/tech-track-23-24/wiki/Donderdag-%7C-Opdracht-1-%7C-Week-2)
+  - [Donderdag | Opdracht: Vaststellen van Datasetkeuzes](https://github.com/MrSmarto/tech-track-23-24/wiki/Donderdag-%7C-Opdracht-1-%7C-Week-2)
   - [Samenvatting](https://github.com/MrSmarto/tech-track-23-24/wiki/Samenvatting-%E2%80%90-Architecture)
 
   
