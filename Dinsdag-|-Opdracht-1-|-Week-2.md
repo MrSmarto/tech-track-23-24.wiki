@@ -1,7 +1,7 @@
 # Dinsdag Opdracht: Onderzoek naar Dataset voor Kaartvisualisatie
 
 ## Doelstelling
-De opdracht van vandaag richt zich op het identificeren van een geschikte dataset voor een kaartvisualisatie. Mijn interesse ging aanvankelijk uit naar thema's zoals immigratie, veiligheid, en werkgelegenheid in Nederland. Na een grondige verkenning van de beschikbare data, ben ik echter geïntrigeerd geraakt door de dynamiek van de bevolkingsontwikkeling.
+De opdracht van vandaag richt zich op het identificeren van een geschikte dataset voor een datavizualisatie. Mijn interesse ging aanvankelijk uit naar thema's zoals immigratie, veiligheid, en werkgelegenheid in Nederland. Na een grondige verkenning van de beschikbare data, ben ik echter geïntrigeerd geraakt door de dynamiek van de bevolkingsontwikkeling.
 
 ## Dataset Keuze
 Uiteindelijk is mijn keuze gevallen op een dataset over de **Bevolkingsontwikkeling; maand en jaar**. Deze dataset bevat gedetailleerde maandelijkse en jaarlijkse gegevens over de veranderingen in de Nederlandse bevolkingsomvang. De kern van deze gegevens omvat:
