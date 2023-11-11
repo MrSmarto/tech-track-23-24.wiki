@@ -20,6 +20,7 @@
 **Week 3: Visualizations**
   - [Maandag | Opdracht: Create BarChart](https://github.com/MrSmarto/tech-track-23-24/wiki/Dinsdag-%7C-Opdracht-1-%7C-Week-2)
   - [Samenvatting](https://github.com/MrSmarto/tech-track-23-24/wiki/Samenvatting-%E2%80%90-Visualizations)
+  - [GeoJSON | Kaart genereren](https://github.com/MrSmarto/tech-track-23-24/wiki/Samenvatting-%E2%80%90-Architecture)
   
 **Week 4: Storytelling**
 
