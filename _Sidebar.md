@@ -3,7 +3,7 @@
 **Wiki**
   - [Start & explanation of this wiki](https://github.com/MrSmarto/tech-track-23-24/wiki)
   
-**Week 1: Initiation**
+**[Week 1 & 2: Voorbereidingsfase en Conceptualisering](https://github.com/MrSmarto/tech-track-23-24/wiki/link-naar-week-1-2)**
   - [Dinsdag | Opdracht 1](https://github.com/MrSmarto/tech-track-23-24/wiki/Dinsdag-%7C-Opdracht-1)
   - [Dinsdag | Opdracht 2](https://github.com/MrSmarto/tech-track-23-24/wiki/Dinsdag-%7C-Opdracht-2)
   - [Dinsdag | Opdracht 3](https://github.com/MrSmarto/tech-track-23-24/wiki/Dinsdag-%7C-Opdracht-3)
