@@ -4,7 +4,7 @@
 
 ## Over dit Project
 
-Dit project, gemaakt door Thijmen Smart, een derdejaars CMD-student aan de HVA, richt zich op het visualiseren van de bevolkingsontwikkeling in Nederlandse gemeenten en provincies van 2002 tot 2022. Met behulp van moderne webtechnologieën zoals Svelte en Leaflet, biedt deze interactieve choropleth-kaart gebruikers een intuïtieve manier om demografische veranderingen te verkennen en te analyseren.
+Dit project, richt zich op het visualiseren van de bevolkingsontwikkeling in Nederlandse gemeenten en provincies van 2002 tot 2022. Met behulp van moderne webtechnologieën zoals Svelte en Leaflet, biedt deze interactieve choropleth-kaart gebruikers een intuïtieve manier om demografische veranderingen te verkennen en te analyseren.
 
 ### Doelen van het Project
 
