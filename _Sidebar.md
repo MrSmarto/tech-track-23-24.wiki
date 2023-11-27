@@ -9,6 +9,8 @@
   - [Dinsdag | Opdracht 3](https://github.com/MrSmarto/tech-track-23-24/wiki/Dinsdag-%7C-Opdracht-3)
   - [Donderdag | Opdracht 1](https://github.com/MrSmarto/tech-track-23-24/wiki/Donderdag-%7C-Opdracht-1)
   - [Donderdag | Opdracht 2](https://github.com/MrSmarto/tech-track-23-24/wiki/Donderdag-%7C-Opdracht-2)
+  - [Onderwerpkeuze en Conceptontwikkeling](https://github.com/MrSmarto/tech-track-23-24/wiki/Onderwerpkeuze-en-Conceptontwikkeling)
+  - [Technologieonderzoek](https://github.com/MrSmarto/tech-track-23-24/wiki/Technologieonderzoek)
   - [Samenvatting](https://github.com/MrSmarto/tech-track-23-24/wiki/Samenvatting-%E2%80%90-Initiation)
   
 **[Week 3: Aanloopproblemen en GeoJSON Uitdagingen](https://github.com/MrSmarto/tech-track-23-24/wiki/link-naar-week-3)**
@@ -26,9 +28,6 @@
 
   
 **[Week 6: Afronding en Fijntuning](https://github.com/MrSmarto/tech-track-23-24/wiki/link-naar-week-6)**
-
-  
-**Week 6: Assessment and Finalization**
 
   
 **[Algemene Reflectie en Leerervaringen](https://github.com/MrSmarto/tech-track-23-24/wiki/link-naar-reflectie)**
