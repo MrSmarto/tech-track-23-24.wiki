@@ -11,26 +11,26 @@
   - [Donderdag | Opdracht 2](https://github.com/MrSmarto/tech-track-23-24/wiki/Donderdag-%7C-Opdracht-2)
   - [Samenvatting](https://github.com/MrSmarto/tech-track-23-24/wiki/Samenvatting-%E2%80%90-Initiation)
   
-**Week 2: Architecture**
+**[Week 3: Aanloopproblemen en GeoJSON Uitdagingen](https://github.com/MrSmarto/tech-track-23-24/wiki/link-naar-week-3)**
   - [Dinsdag | Opdracht: Research Datasets](https://github.com/MrSmarto/tech-track-23-24/wiki/Dinsdag-%7C-Opdracht-1-%7C-Week-2)
   - [Donderdag | Opdracht: Vaststellen van Datasetkeuzes](https://github.com/MrSmarto/tech-track-23-24/wiki/Donderdag-%7C-Opdracht-1-%7C-Week-2)
   - [Samenvatting](https://github.com/MrSmarto/tech-track-23-24/wiki/Samenvatting-%E2%80%90-Architecture)
 
   
-**Week 3: Visualizations**
+**[Week 4: Debugging en Implementatie](https://github.com/MrSmarto/tech-track-23-24/wiki/link-naar-week-4)**
   - [Maandag | Opdracht: Create BarChart](https://github.com/MrSmarto/tech-track-23-24/wiki/Dinsdag-%7C-Opdracht-1-%7C-Week-2)
   - [Samenvatting](https://github.com/MrSmarto/tech-track-23-24/wiki/Samenvatting-%E2%80%90-Visualizations)
   - [GeoJSON | Kaart genereren](https://github.com/MrSmarto/tech-track-23-24/wiki/Samenvatting-%E2%80%90-Architecture)
   
-**Week 4: Storytelling**
+**[Week 5: Functionaliteit en Interactiviteit](https://github.com/MrSmarto/tech-track-23-24/wiki/link-naar-week-5)**
 
   
-**Week 5: Advanced Features**
+**[Week 6: Afronding en Fijntuning](https://github.com/MrSmarto/tech-track-23-24/wiki/link-naar-week-6)**
 
   
 **Week 6: Assessment and Finalization**
 
   
-**Resources & References**
+**[Algemene Reflectie en Leerervaringen](https://github.com/MrSmarto/tech-track-23-24/wiki/link-naar-reflectie)**
   - Tools, libraries, and references used
   
