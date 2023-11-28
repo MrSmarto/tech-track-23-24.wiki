@@ -16,7 +16,7 @@
   - [Dinsdag | Opdracht: Research Datasets](https://github.com/MrSmarto/tech-track-23-24/wiki/Dinsdag-%7C-Opdracht-1-%7C-Week-2)
   - [Donderdag | Opdracht: Vaststellen van Datasetkeuzes](https://github.com/MrSmarto/tech-track-23-24/wiki/Donderdag-%7C-Opdracht-1-%7C-Week-2)
   - [Technologieonderzoek](https://github.com/MrSmarto/tech-track-23-24/wiki/Technologieonderzoek)
-  - [Samenvatting](https://github.com/MrSmarto/tech-track-23-24/wiki/Samenvatting-%E2%80%90-Initiation)
+  - [Samenvatting](https://github.com/MrSmarto/tech-track-23-24/wiki/Samenvatting-%E2%80%90-week-2)
   
 **[Week 3: Aanloopproblemen en GeoJSON Uitdagingen](https://github.com/MrSmarto/tech-track-23-24/wiki/link-naar-week-3)**
   - [Dinsdag | Opdracht: Research Datasets](https://github.com/MrSmarto/tech-track-23-24/wiki/Dinsdag-%7C-Opdracht-1-%7C-Week-2)
