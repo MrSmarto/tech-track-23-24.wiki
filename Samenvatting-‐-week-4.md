@@ -20,7 +20,7 @@ De focus van woensdag lag op scroll snap. Ik keek naar een presentatie van Adam 
 
 #### Donderdag: Verder Werken aan Data Visualisatie
 
-Op donderdag ging ik verder met mijn datavisualisatieproject. Ik bestudeerde de best practices van animate.css, een bibliotheek die ik wilde integreren in mijn project.
+Op donderdag ging ik verder met mijn datavisualisatieproject. Ik bestudeerde de best practices van global.css, een bibliotheek die ik wilde integreren in mijn project.
 
 #### Vrijdag: Introductie tot GSAP voor Animaties
 
