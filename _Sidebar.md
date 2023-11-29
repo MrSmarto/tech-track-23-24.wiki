@@ -18,23 +18,32 @@
   - [Technologieonderzoek](https://github.com/MrSmarto/tech-track-23-24/wiki/Technologieonderzoek)
   - [Samenvatting](https://github.com/MrSmarto/tech-track-23-24/wiki/Samenvatting-%E2%80%90-week-2)
   
-**[Week 3: Aanloopproblemen en GeoJSON Uitdagingen](https://github.com/MrSmarto/tech-track-23-24/wiki/link-naar-week-3)**
+**[Week 3: Aanloopproblemen eerste pogingen bouwen app](https://github.com/MrSmarto/tech-track-23-24/wiki/link-naar-week-3)**
+  - [Dinsdag | Opdracht: Research Datasets](https://github.com/MrSmarto/tech-track-23-24/wiki/Dinsdag-%7C-Opdracht-1-%7C-Week-2)
+  - [Donderdag | Opdracht: Vaststellen van Datasetkeuzes](https://github.com/MrSmarto/tech-track-23-24/wiki/Donderdag-%7C-Opdracht-1-%7C-Week-2)
+  - [Samenvatting](https://github.com/MrSmarto/tech-track-23-24/wiki/Samenvatting-%E2%80%90-week-3)
+
+  
+**[Week 4: Debugging](https://github.com/MrSmarto/tech-track-23-24/wiki/link-naar-week-4)**
+  - [Dinsdag | Opdracht: Research Datasets](https://github.com/MrSmarto/tech-track-23-24/wiki/Dinsdag-%7C-Opdracht-1-%7C-Week-2)
+  - [Donderdag | Opdracht: Vaststellen van Datasetkeuzes](https://github.com/MrSmarto/tech-track-23-24/wiki/Donderdag-%7C-Opdracht-1-%7C-Week-2)
+  - [Samenvatting](https://github.com/MrSmarto/tech-track-23-24/wiki/Samenvatting-%E2%80%90-Architecture)
+  
+**[Week 5: Functionaliteit, Bouwen & Componenten](https://github.com/MrSmarto/tech-track-23-24/wiki/link-naar-week-5)**
   - [Dinsdag | Opdracht: Research Datasets](https://github.com/MrSmarto/tech-track-23-24/wiki/Dinsdag-%7C-Opdracht-1-%7C-Week-2)
   - [Donderdag | Opdracht: Vaststellen van Datasetkeuzes](https://github.com/MrSmarto/tech-track-23-24/wiki/Donderdag-%7C-Opdracht-1-%7C-Week-2)
   - [Samenvatting](https://github.com/MrSmarto/tech-track-23-24/wiki/Samenvatting-%E2%80%90-Architecture)
 
   
-**[Week 4: Debugging en Implementatie](https://github.com/MrSmarto/tech-track-23-24/wiki/link-naar-week-4)**
-  - [Maandag | Opdracht: Create BarChart](https://github.com/MrSmarto/tech-track-23-24/wiki/Dinsdag-%7C-Opdracht-1-%7C-Week-2)
-  - [Samenvatting](https://github.com/MrSmarto/tech-track-23-24/wiki/Samenvatting-%E2%80%90-Visualizations)
-  - [GeoJSON | Kaart genereren](https://github.com/MrSmarto/tech-track-23-24/wiki/Samenvatting-%E2%80%90-Architecture)
-  
-**[Week 5: Functionaliteit, Interactiviteit & Componenten](https://github.com/MrSmarto/tech-track-23-24/wiki/link-naar-week-5)**
-
-  
 **[Week 6: Afronding en Fijntuning](https://github.com/MrSmarto/tech-track-23-24/wiki/link-naar-week-6)**
+  - [Dinsdag | Opdracht: Research Datasets](https://github.com/MrSmarto/tech-track-23-24/wiki/Dinsdag-%7C-Opdracht-1-%7C-Week-2)
+  - [Donderdag | Opdracht: Vaststellen van Datasetkeuzes](https://github.com/MrSmarto/tech-track-23-24/wiki/Donderdag-%7C-Opdracht-1-%7C-Week-2)
+  - [Samenvatting](https://github.com/MrSmarto/tech-track-23-24/wiki/Samenvatting-%E2%80%90-Architecture)
 
   
 **[Algemene Reflectie en Leerervaringen](https://github.com/MrSmarto/tech-track-23-24/wiki/link-naar-reflectie)**
   - Tools, libraries, and references used
+  - [Dinsdag | Opdracht: Research Datasets](https://github.com/MrSmarto/tech-track-23-24/wiki/Dinsdag-%7C-Opdracht-1-%7C-Week-2)
+  - [Donderdag | Opdracht: Vaststellen van Datasetkeuzes](https://github.com/MrSmarto/tech-track-23-24/wiki/Donderdag-%7C-Opdracht-1-%7C-Week-2)
+  - [Samenvatting](https://github.com/MrSmarto/tech-track-23-24/wiki/Samenvatting-%E2%80%90-Architecture)
   
