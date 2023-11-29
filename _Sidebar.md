@@ -31,7 +31,10 @@
   
 **[Week 5: Functionaliteit, Bouwen & Componenten]**
 
-  - [Samenvatting](https://github.com/MrSmarto/tech-track-23-24/wiki/Samenvatting-%E2%80%90-Architecture)
+  - [Samenvatting](https://github.com/MrSmarto/tech-track-23-24/wiki/Samenvatting-%E2%80%90-week-5)
+  - [Doorbraak en Intense Ontwikkeling](https://github.com/MrSmarto/tech-track-23-24/wiki/Doorbraak-en-Intense-Ontwikkeling)
+  - [Data set: CBS Bevolkingsontwikkeling](https://github.com/MrSmarto/tech-track-23-24/wiki/Data-set:-CBS-Bevolkingsontwikkeling)
+  - [Structuur & Uitwerking](https://github.com/MrSmarto/tech-track-23-24/wiki/Structurering-van-Code-in--page.svelte)
 
   
 **[Week 6: Afronding en Fijntuning]**
