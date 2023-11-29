@@ -18,27 +18,24 @@
   - [Technologieonderzoek](https://github.com/MrSmarto/tech-track-23-24/wiki/Technologieonderzoek)
   - [Samenvatting](https://github.com/MrSmarto/tech-track-23-24/wiki/Samenvatting-%E2%80%90-week-2)
   
-**[Week 3: Aanloopproblemen eerste pogingen bouwen app](https://github.com/MrSmarto/tech-track-23-24/wiki/link-naar-week-3)**
-  - [Dinsdag | Opdracht: Research Datasets](https://github.com/MrSmarto/tech-track-23-24/wiki/Dinsdag-%7C-Opdracht-1-%7C-Week-2)
-  - [Donderdag | Opdracht: Vaststellen van Datasetkeuzes](https://github.com/MrSmarto/tech-track-23-24/wiki/Donderdag-%7C-Opdracht-1-%7C-Week-2)
-  - [Samenvatting](https://github.com/MrSmarto/tech-track-23-24/wiki/Samenvatting-%E2%80%90-week-3)
+**Week 3: Aanloopproblemen eerste pogingen bouwen app**
+  - [Samenvatting](https://github.com/MrSmarto/tech-track-23-24/wiki/Samenvatting-%E2%80%90-week-4)
   - [Eerste Struikelblokken en Diepgaande Verkenning](https://github.com/MrSmarto/tech-track-23-24/wiki/Eerste-Struikelblokken-en-Diepgaande-Verkenning)
 
   
-**[Week 4: Debugging](https://github.com/MrSmarto/tech-track-23-24/wiki/link-naar-week-4)**
-  - [Dinsdag | Opdracht: Research Datasets](https://github.com/MrSmarto/tech-track-23-24/wiki/Dinsdag-%7C-Opdracht-1-%7C-Week-2)
-  - [Donderdag | Opdracht: Vaststellen van Datasetkeuzes](https://github.com/MrSmarto/tech-track-23-24/wiki/Donderdag-%7C-Opdracht-1-%7C-Week-2)
-  - [Samenvatting](https://github.com/MrSmarto/tech-track-23-24/wiki/Samenvatting-%E2%80%90-Architecture)
+**Week 4: Debugging**
+  - [Samenvatting](https://github.com/MrSmarto/tech-track-23-24/wiki/Samenvatting-%E2%80%90-week-4)
+  - [Diepgaand Onderzoek en Technische Uitdagingen](https://github.com/MrSmarto/tech-track-23-24/wiki/Diepgaand-Onderzoek-en-Technische-Uitdagingen)
+  - [Bevindingen](https://github.com/MrSmarto/tech-track-23-24/wiki/Bevindingen)
+
   
-**[Week 5: Functionaliteit, Bouwen & Componenten](https://github.com/MrSmarto/tech-track-23-24/wiki/link-naar-week-5)**
-  - [Dinsdag | Opdracht: Research Datasets](https://github.com/MrSmarto/tech-track-23-24/wiki/Dinsdag-%7C-Opdracht-1-%7C-Week-2)
-  - [Donderdag | Opdracht: Vaststellen van Datasetkeuzes](https://github.com/MrSmarto/tech-track-23-24/wiki/Donderdag-%7C-Opdracht-1-%7C-Week-2)
+**[Week 5: Functionaliteit, Bouwen & Componenten]**
+
   - [Samenvatting](https://github.com/MrSmarto/tech-track-23-24/wiki/Samenvatting-%E2%80%90-Architecture)
 
   
-**[Week 6: Afronding en Fijntuning](https://github.com/MrSmarto/tech-track-23-24/wiki/link-naar-week-6)**
-  - [Dinsdag | Opdracht: Research Datasets](https://github.com/MrSmarto/tech-track-23-24/wiki/Dinsdag-%7C-Opdracht-1-%7C-Week-2)
-  - [Donderdag | Opdracht: Vaststellen van Datasetkeuzes](https://github.com/MrSmarto/tech-track-23-24/wiki/Donderdag-%7C-Opdracht-1-%7C-Week-2)
+**[Week 6: Afronding en Fijntuning]**
+
   - [Samenvatting](https://github.com/MrSmarto/tech-track-23-24/wiki/Samenvatting-%E2%80%90-Architecture)
 
   
