@@ -25,11 +25,11 @@
   
 **Week 4: Debugging**
   - [Samenvatting](https://github.com/MrSmarto/tech-track-23-24/wiki/Samenvatting-%E2%80%90-week-4)
-  - [Diepgaand Onderzoek en Technische Uitdagingen](https://github.com/MrSmarto/tech-track-23-24/wiki/Diepgaand-Onderzoek-en-Technische-Uitdagingen)
+  - [Diepgaand Onderzoek Geojson en Uitdagingen](https://github.com/MrSmarto/tech-track-23-24/wiki/Diepgaand-Onderzoek-en-Technische-Uitdagingen)
   - [Bevindingen](https://github.com/MrSmarto/tech-track-23-24/wiki/Bevindingen)
 
   
-**[Week 5: Functionaliteit, Bouwen & Componenten]**
+**Week 5: Functionaliteit, Bouwen & Componenten**
 
   - [Samenvatting](https://github.com/MrSmarto/tech-track-23-24/wiki/Samenvatting-%E2%80%90-week-5)
   - [Doorbraak en Intense Ontwikkeling](https://github.com/MrSmarto/tech-track-23-24/wiki/Doorbraak-en-Intense-Ontwikkeling)
@@ -37,7 +37,7 @@
   - [Structuur & Uitwerking](https://github.com/MrSmarto/tech-track-23-24/wiki/Structurering-van-Code-in--page.svelte)
 
   
-**[Week 6: Afronding en Fijntuning]**
+**Week 6: Afronding en Fijntuning**
 
   - [Samenvatting](https://github.com/MrSmarto/tech-track-23-24/wiki/Samenvatting-%E2%80%90-Architecture)
 
