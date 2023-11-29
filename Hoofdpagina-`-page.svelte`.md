@@ -169,6 +169,10 @@ Een informatieve knop die gebruikt wordt om de overlay te tonen en te verbergen,
 ## 3. Styling
 De styling wordt beheerd via een globaal CSS-bestand [`Global.css`](), wat zorgt voor een consistente look-and-feel door de hele applicatie.
 
+```javascript
+  @import "../styles/Global.css";
+```
+
 ## 4. Component-specifieke Scripts
 Elk component heeft zijn eigen script dat specifieke logica en functionaliteit bevat, zoals het wisselen van lagen, het weergeven van de legenda, en het beheren van de overlay.
 
