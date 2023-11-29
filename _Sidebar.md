@@ -22,6 +22,7 @@
   - [Dinsdag | Opdracht: Research Datasets](https://github.com/MrSmarto/tech-track-23-24/wiki/Dinsdag-%7C-Opdracht-1-%7C-Week-2)
   - [Donderdag | Opdracht: Vaststellen van Datasetkeuzes](https://github.com/MrSmarto/tech-track-23-24/wiki/Donderdag-%7C-Opdracht-1-%7C-Week-2)
   - [Samenvatting](https://github.com/MrSmarto/tech-track-23-24/wiki/Samenvatting-%E2%80%90-week-3)
+  - [Eerste Struikelblokken en Diepgaande Verkenning](https://github.com/MrSmarto/tech-track-23-24/wiki/Eerste-Struikelblokken-en-Diepgaande-Verkenning)
 
   
 **[Week 4: Debugging](https://github.com/MrSmarto/tech-track-23-24/wiki/link-naar-week-4)**
