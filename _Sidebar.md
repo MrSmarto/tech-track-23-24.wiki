@@ -44,8 +44,7 @@
   - [Samenvatting](https://github.com/MrSmarto/tech-track-23-24/wiki/Samenvatting-%E2%80%90-week-6)
   - [Hoofdpagina ` page.svelte`](https://github.com/MrSmarto/tech-track-23-24/wiki/Hoofdpagina-%60-page.svelte%60)
   
-**[Algemene Reflectie en Leerervaringen](https://github.com/MrSmarto/tech-track-23-24/wiki/link-naar-reflectie)**
-  - [Samenvatting](https://github.com/MrSmarto/tech-track-23-24/wiki/Samenvatting-%E2%80%90-Architecture)
+**Algemene Reflectie en Leerervaringen**
   - Tools, libraries, and references used
  
 
