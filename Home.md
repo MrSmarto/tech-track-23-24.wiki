@@ -1,4 +1,4 @@
-# Welkom bij de Interactieve Choropleth Kaart Wiki
+# Welkom bij de interactieve choropleth kaart wiki
 
 ![Interactieve kaart (1500 x 750 px) copy](https://github.com/MrSmarto/tech-track-23-24/assets/118122875/32a3d577-f5be-4ea5-9999-3771a7753f85)
 
