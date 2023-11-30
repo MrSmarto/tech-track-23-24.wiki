@@ -1,4 +1,4 @@
-## Week 2 Samenvatting: Het Leggen van Mijn Fundamenten voor Interactieve Data Visualisatie
+## Week 2 Samenvatting: Technologieonderzoek
 
 In de tweede week van de Tech-Track richtte ik me op het opzetten van de basis voor mijn interactieve datavisualisatie en het onderzoeken van datasets. Deze week was een cruciaal moment van voorbereiding en planning, waar ik verschillende aspecten van datavisualisatie en technologie verkende.
 
