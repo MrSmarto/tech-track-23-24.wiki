@@ -35,7 +35,7 @@ Deze Wiki is georganiseerd in verschillende secties, die elk een specifiek aspec
 - **Week 6: Afronding en Fijntuning**
   - Integratie van externe libraries en finalisering van het project.
 - **Algemene Reflectie en Leerervaringen**
-  - Persoonlijke reflecties en opgedane ervaringen gedurende het project.
+  - Bronnen
 
 ## Bekijk het Project
 
