@@ -1,12 +1,20 @@
 # Week 5: De Diepe Duik in Dataset Verwerking
 
 ## Inleiding
-Tijdens week 5 stond mijn project in het teken van het omgaan met een bijzonder complexe dataset van het Centraal Bureau voor de Statistiek (CBS), beschikbaar via [opendata.cbs.nl](https://opendata.cbs.nl/statline/portal.html?_la=nl&_catalog=CBS&tableId=37230ned&_theme=261). De dataset, getiteld "Bevolkingsontwikkeling; regio per maand", bevatte een overweldigende hoeveelheid van meer dan 228.000 datapunten die de bevolkingsontwikkeling in Nederlandse gemeenten en provincies van 2002 tot 2022 in kaart brachten.
+Tijdens week 5 stond mijn project in het teken van het omgaan met een bijzonder complexe dataset van het Centraal Bureau voor de Statistiek (CBS), beschikbaar via [opendata.cbs.nl](https://opendata.cbs.nl/statline/portal.html?_la=nl&_catalog=CBS&tableId=37230ned&_theme=261). De dataset, getiteld "Bevolkingsontwikkeling; regio per maand", bevatte een overweldigende hoeveelheid van meer dan 178.000 datapunten die de bevolkingsontwikkeling in Nederlandse gemeenten en provincies van 2002 tot 2022 in kaart brachten.
 
 ## Uitdagingen met de CBS Dataset
 - **Grootte en Complexiteit**: Met 228.403 datapunten was de dataset niet alleen groot, maar ook complex vanwege de gedetailleerde informatie per gemeente en provincie.
 - **Beperkingen API**: Het CBS stelt een limiet van 10.000 datapunten per API-aanroep, wat niet voldeed aan mijn behoeften voor het project.
 - **Data Opschonen**: De grootste uitdaging was het opschonen en transformeren van deze data naar een bruikbaar formaat dat compatibel is met de geojson bestanden.
+
+<img width="754" alt="Screenshot 2023-11-30 at 10 30 07" src="https://github.com/MrSmarto/tech-track-23-24/assets/118122875/143d0e6d-a757-4ac3-a5a9-7fc1ed391936">
+
+<img width="797" alt="Screenshot 2023-11-30 at 10 32 32" src="https://github.com/MrSmarto/tech-track-23-24/assets/118122875/9318437e-c3b6-491f-bf64-2e82b112f91f">
+
+<img width="340" alt="Screenshot 2023-11-30 at 10 27 10" src="https://github.com/MrSmarto/tech-track-23-24/assets/118122875/275df47f-ea7c-4972-a8ae-f59dea15aa49">
+
+
 
 ## De Aanpak voor Data Verwerking
 1. **Directe Download**: In plaats van de API te gebruiken, koos ik ervoor om de data rechtstreeks van de CBS-website te downloaden.
@@ -17,6 +25,7 @@ Tijdens week 5 stond mijn project in het teken van het omgaan met een bijzonder 
 - **Herstructureren**: Het omzetten van de gedownloade data naar een formaat dat effectief kon worden gebruikt in combinatie met de geojson-lagen was een tijdrovend proces.
 - **Data Compatibiliteit**: Het koppelen van de statische CBS-data aan de dynamische geojson-bestanden vereiste nauwkeurige data mapping en compatibiliteitscontroles.
 - **Trial and Error**: Dit proces omvatte veel trial-and-error, waarbij ik meerdere methoden moest testen om de data correct te koppelen.
+
 
 ## Technieken voor Data Integratie
 1. **Datapunten Reduceren**: Een eerste stap was het verminderen van het aantal datapunten door alleen relevante data te selecteren die nodig waren voor de visualisatie.
