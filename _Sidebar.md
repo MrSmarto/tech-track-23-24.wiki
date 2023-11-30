@@ -29,6 +29,7 @@
   - [Samenvatting](https://github.com/MrSmarto/tech-track-23-24/wiki/Samenvatting-%E2%80%90-week-4)
   - [Diepgaand Onderzoek Geojson en Uitdagingen](https://github.com/MrSmarto/tech-track-23-24/wiki/Diepgaand-Onderzoek-en-Technische-Uitdagingen)
   - [Bevindingen](https://github.com/MrSmarto/tech-track-23-24/wiki/Bevindingen)
+  - [DIKW‐Piramide](https://github.com/MrSmarto/tech-track-23-24/wiki/DIKW%E2%80%90Piramide)
 
   
 **Week 5: Functionaliteit, Bouwen & Componenten**
@@ -50,8 +51,6 @@
   - [OverlayControlsComponent](https://github.com/MrSmarto/tech-track-23-24/wiki/OverlayControlsComponent)
   - [TitleComponent](https://github.com/MrSmarto/tech-track-23-24/wiki/TitleComponent)
   
-**Algemene Reflectie en Leerervaringen**
-  - Tools, libraries, and references used
  
 
   
