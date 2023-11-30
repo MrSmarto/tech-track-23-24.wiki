@@ -33,6 +33,11 @@ Nederlandse GeoJSON
 
 ## Inspiratiebronnen en Voorbeelden
 
+### Gemeente Amsterdam Kaart
+Datakaart Amsterdam
+- URL: [Amsterdamse kaart](https://data.amsterdam.nl/data/geozoek/?center=52.3741887%2C4.8974963&zoom=9)
+- Beschrijving: Optie om op alle soorten relevante data te filteren en daarbij een passende datavizualisatie te zien op een interactieve kaart op het web.
+
 ### Waterbeheer Informatie
 Inspiratiekaart Waterbeheer
 - URL: [Waterinfo RWS](https://waterinfo.rws.nl/#/thema/Waterbeheer)
