@@ -4,7 +4,7 @@
   - [Start & explanation of this wiki](https://github.com/MrSmarto/tech-track-23-24/wiki)
   
 **Week 1: Voorbereidingsfase & Conceptualisering**
-  - [Samenvatting](https://github.com/MrSmarto/tech-track-23-24/wiki/Samenvatting-%E2%80%90-Initiation)
+  - [Samenvatting](https://github.com/MrSmarto/tech-track-23-24/wiki/Samenvatting-%E2%80%90-week-1)
   - [Dinsdag | Opdracht 1](https://github.com/MrSmarto/tech-track-23-24/wiki/Dinsdag-%7C-Opdracht-1)
   - [Dinsdag | Opdracht 2](https://github.com/MrSmarto/tech-track-23-24/wiki/Dinsdag-%7C-Opdracht-2)
   - [Dinsdag | Opdracht 3](https://github.com/MrSmarto/tech-track-23-24/wiki/Dinsdag-%7C-Opdracht-3)
