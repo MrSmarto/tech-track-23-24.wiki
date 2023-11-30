@@ -45,10 +45,10 @@
   - [Hoofdpagina ` page.svelte`](https://github.com/MrSmarto/tech-track-23-24/wiki/Hoofdpagina-%60-page.svelte%60)
   - [LayerSwitchComponent](https://github.com/MrSmarto/tech-track-23-24/wiki/LayerSwitchComponent)
   - [LegendComponent](https://github.com/MrSmarto/tech-track-23-24/wiki/LegendComponent)
-  - [Hoofdpagina ` page.svelte`](https://github.com/MrSmarto/tech-track-23-24/wiki/Hoofdpagina-%60-page.svelte%60)
-  - [Hoofdpagina ` page.svelte`](https://github.com/MrSmarto/tech-track-23-24/wiki/Hoofdpagina-%60-page.svelte%60)
-  - [Hoofdpagina ` page.svelte`](https://github.com/MrSmarto/tech-track-23-24/wiki/Hoofdpagina-%60-page.svelte%60)
-  - [Hoofdpagina ` page.svelte`](https://github.com/MrSmarto/tech-track-23-24/wiki/Hoofdpagina-%60-page.svelte%60)
+  - [MapComponent](https://github.com/MrSmarto/tech-track-23-24/wiki/MapComponent)
+  - [OverlayComponent](https://github.com/MrSmarto/tech-track-23-24/wiki/OverlayComponent)
+  - [OverlayControlsComponent](https://github.com/MrSmarto/tech-track-23-24/wiki/OverlayControlsComponent)
+  - [TitleComponent](https://github.com/MrSmarto/tech-track-23-24/wiki/TitleComponent)
   
 **Algemene Reflectie en Leerervaringen**
   - Tools, libraries, and references used
