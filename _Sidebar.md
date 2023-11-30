@@ -50,6 +50,9 @@
   - [OverlayComponent](https://github.com/MrSmarto/tech-track-23-24/wiki/OverlayComponent)
   - [OverlayControlsComponent](https://github.com/MrSmarto/tech-track-23-24/wiki/OverlayControlsComponent)
   - [TitleComponent](https://github.com/MrSmarto/tech-track-23-24/wiki/TitleComponent)
+
+**Algemene Reflectie en Leerervaringen**
+  - [Bronnen](https://github.com/MrSmarto/tech-track-23-24/wiki/Bronnen)
   
  
 
