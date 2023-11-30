@@ -23,12 +23,14 @@
   - [Samenvatting](https://github.com/MrSmarto/tech-track-23-24/wiki/Samenvatting-%E2%80%90-week-4)
   - [Eerste Struikelblokken en Diepgaande Verkenning](https://github.com/MrSmarto/tech-track-23-24/wiki/Eerste-Struikelblokken-en-Diepgaande-Verkenning)
 
+
   
 **Week 4: Debugging**
   - [Samenvatting](https://github.com/MrSmarto/tech-track-23-24/wiki/Samenvatting-%E2%80%90-week-4)
   - [Diepgaand Onderzoek Geojson en Uitdagingen](https://github.com/MrSmarto/tech-track-23-24/wiki/Diepgaand-Onderzoek-en-Technische-Uitdagingen)
   - [Bevindingen](https://github.com/MrSmarto/tech-track-23-24/wiki/Bevindingen)
   - [DIKW‐Piramide](https://github.com/MrSmarto/tech-track-23-24/wiki/DIKW%E2%80%90Piramide)
+  - [Storytelling](https://github.com/MrSmarto/tech-track-23-24/wiki/Storytelling)
 
   
 **Week 5: Functionaliteit, Bouwen & Componenten**
