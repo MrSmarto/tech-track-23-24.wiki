@@ -1,4 +1,4 @@
-## Week 3 Samenvatting: Aanloopproblemen en Eerste Pogingen tot het Bouwen van de App
+## Week 3 Samenvatting: Aanloopproblemen en Eerste pogingen tot het bouwen van de app
 
 ### Introductie
 De derde week van mijn Tech-Track avontuur was het startschot voor het daadwerkelijk creëren van een interactieve visualisatie. Na de voorbereidende weken, was het nu tijd om mijn kennis en concepten in praktijk te brengen, met een focus op de D3.js bibliotheek van Mike Bostock.
