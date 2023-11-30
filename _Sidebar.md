@@ -15,7 +15,8 @@
 
 **Week 2: Technologieonderzoek**
   - [Samenvatting](https://github.com/MrSmarto/tech-track-23-24/wiki/Samenvatting-%E2%80%90-week-2)
-  - [Dinsdag Opdracht: Onderzoek en Visualisatie](https://github.com/MrSmarto/tech-track-23-24/wiki/Dinsdag-%7C-Week-2)
+  - [Dinsdag Opdracht: Onderzoek Dataset en Visualisatie](https://github.com/MrSmarto/tech-track-23-24/wiki/Dinsdag-%7C-Week-2)
+  - [Donderdag Opdracht: Keuze Dataset](https://github.com/MrSmarto/tech-track-23-24/wiki/Donderdag-Opdracht:-Keuze-Dataset)
   - [Technologieonderzoek](https://github.com/MrSmarto/tech-track-23-24/wiki/Technologieonderzoek)
   
 
